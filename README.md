@@ -33,14 +33,6 @@ I believe technology can be analytical *and* creative — that’s where my work
 
 ---
 
-### 📊 GitHub Stats  
-
-![Rebecca's GitHub stats](https://github-readme-stats.vercel.app/api?username=rebeccacampos&show_icons=true&title_color=0c1a55&icon_color=0c1a55&text_color=333&bg_color=ffffff)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rebeccacampos&layout=compact&title_color=0c1a55&text_color=333&bg_color=ffffff)
-
----
-
 ### 🌐 Connect with Me
 📫 [Email](mailto:rebeccamachadocampos@gmail.com)  
 💼 [LinkedIn](https://www.linkedin.com/in/rebecca-campos-9104b4257/)  
